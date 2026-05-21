@@ -43,3 +43,5 @@ npm run e2e
 ```
 
 The e2e suite expects the backend to be running.
+
+Lighthouse
